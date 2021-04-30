@@ -55,12 +55,12 @@ In order to be able to contributre to this project, compile and upload the FW to
 - be familiar with Arduino
 - download and install a bunch of software
 - get used to Git and GitHub in order to commit your changes
-- get familiar with [Automaton framework](Automaton.md)
+- get familiar with [Automaton framework](Automaton)
 
 We strongly recommend to install VS Code and PlatformIO extension.
 
-- [Get ready with GitHub](git.md)
-- [Configure VS Code plus PlatformIO](VSCode-PlatformIO.md)
+- [Get ready with GitHub](Git)
+- [Configure VS Code plus PlatformIO](VSCode-PlatformIO)
 
 ---
 
@@ -81,7 +81,7 @@ This new release candidate is testes by selected developers and, if all the test
 ---
 
 ## FAQ
-FAQ and troubleshooting can be found [here](FAQ.md)
+FAQ and troubleshooting can be found [here](FAQ)
 
 ---
 
