@@ -18,10 +18,10 @@ Some golden rules:
 
 ## State machine flowcharts
 ### Motion Module
-![Motion Module](Images/Automaton/CoreMotion.png)
+![Motion Module](images/Automaton/CoreMotion.png)
 
 ### Led Module
-![Led Module](Images/Automaton/CoreLed.png)
+![Led Module](images/Automaton/CoreLed.png)
 
 ### Audio Module
-![Audio Module](Images/Automaton/CoreAudio.png)
+![Audio Module](images/Automaton/CoreAudio.png)
