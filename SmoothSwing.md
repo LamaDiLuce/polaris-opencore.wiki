@@ -30,7 +30,7 @@ This is the list of the sound font names used. If you have less smooth swing sou
 - SMOOTHSWINGH_6_0.RAW
 - SMOOTHSWINGH_7_0.RAW
 - SMOOTHSWINGH_8_0.RAW
-- SMOOTHSWINGH_1_0.RAW
+- SMOOTHSWINGL_1_0.RAW
 - SMOOTHSWINGL_2_0.RAW
 - SMOOTHSWINGL_3_0.RAW
 - SMOOTHSWINGL_4_0.RAW
@@ -49,7 +49,7 @@ This is the list of the sound font names used. If you have less smooth swing sou
 - CLASH_9_0.RAW
 - CLASH_10_0.RAW
 
-If you don't want to use the SmoothSwing, then you have to set to *false* the variable **USE_SMOOTH_SWING** in the file *CoreAudio.h* and load the normal swing files:
+If you don't want to use the SmoothSwing, then you have to set to ***false*** the variable **USE_SMOOTH_SWING** in the file ***CoreAudio.h*** and load the normal swing files:
 - SWING_1_0.RAW
 - SWING_2_0.RAW
 - SWING_3_0.RAW
@@ -77,12 +77,12 @@ If you are an audio creator you can use the program of your choice and work on t
 
 If you are not experienced, you can try to use an example developed using SoX (Sound eXchange, a cross-platform audio editing software).
 
-Download the file ***[SoX_for_Polaris_EVO.zip](../blob/SmoothSwing/Utilities/SoX_for_Polaris_EVO.zip).zip*** from the repository and unzip it in the folder where the audio files are located.
+Download the file ***[SoX_for_Polaris_EVO.zip](../blob/SmoothSwing/Utilities/SoX_for_Polaris_EVO.zip)*** from the repository and unzip it in the folder where the audio files are located.
 
 You can run the command ***create_smoothswing_from_hum_wav.cmd*** or ***create_smoothswing_from_hum_raw.cmd***, depending on the input file that you have (wav or raw).
 
 ## Send sounds to the saber
-Download the file ***[SoX_for_Polaris_EVO.zip](../blob/SmoothSwing/Utilities/SoX_for_Polaris_EVO.zip).zip*** from the repository and unzip it in the folder where the audio files are located.
+Download the file ***[SoX_for_Polaris_EVO.zip](../blob/SmoothSwing/Utilities/SoX_for_Polaris_EVO.zip)*** from the repository and unzip it in the folder where the audio files are located.
 
 Run the command ***sendtosaber_erase_and_send_all.cmd*** in order to erase all the files on the saber and upload the new ones.
 
