@@ -10,14 +10,18 @@ Each sound pair has a high pitch sound and a low pitch sound. At the beginning o
 
 During the swing, the angular speed is integrated over time and the travel angle is computed.
 
-This travel is used to modulate the volume of each sound in the pair. At the beginning of the swing, sound A has a higher volume and the sound B is muted. During the movement, the volume of sound A is decreased and the volume and sound B is increased. This creates a crossfade between the high pitch and the low pitch sounds, simulating the Doppler effect.
+This travel is used to modulate the volume of each sound in the pair. At the beginning of the swing, sound A has a higher volume and sound B is muted. During the movement, the volume of sound A is decreased and the volume and sound B is increased. This creates a crossfade between the high pitch and the low pitch sounds, simulating the Doppler effect.
 
 The total volume of the swing pair is modulated by the "swing strength" (the speed). Thus for a fast swing, this effect is more pronounced.
 
 The normal HUM sound is always reproduced and it's just ducked during the swing.
 
-## Sound fonts names
-This is the list of the sound font names used. If you have less smooth swing sounds, duplicate some of them or change the max number of the random selection in the FW.
+## How to enable Smoothswing
+To configure the swing behavior you have to specify the filenames.
+This can be done via [PC software](http://sabers.amazer.uk/?p=gilthoniel) on Win and Mac.
+
+## Default sound fonts names
+This is the list of the default sound font names used. You can use different file names and update the saber according.
 
 - HUM_0.RAW
 - POWEROFF_0.RAW
@@ -49,7 +53,7 @@ This is the list of the sound font names used. If you have less smooth swing sou
 - CLASH_9_0.RAW
 - CLASH_10_0.RAW
 
-If you don't want to use the SmoothSwing, then you have to set to ***false*** the variable **USE_SMOOTH_SWING** in the file ***CoreAudio.h*** and load the normal swing files:
+If you don't want to use the SmoothSwing, you can set the legacy swing sounds. The default name of swing files are:
 - SWING_1_0.RAW
 - SWING_2_0.RAW
 - SWING_3_0.RAW
@@ -73,7 +77,7 @@ You can run the command ***convert_from_CFX_to_Polaris_EVO.cmd*** or ***convert_
 ## Create SmoothSwing pairs from the HUM sound
 If you like your sound font, you can try to make the smooth swing sound pairs from your hum.
 
-If you are an audio creator you can use the program of your choice and work on the main hum file, producing a set of smooth swing pair applying high and low pitch transformation (you can also add overdrive, tremolo, and other effects that you like).
+If you are an audio creator you can use the program of your choice and work on the main hum file, producing a set of smooth swing pairs applying high and low pitch transformation (you can also add overdrive, tremolo, and other effects that you like).
 
 If you are not experienced, you can try to use an example developed using SoX (Sound eXchange, a cross-platform audio editing software).
 
@@ -84,12 +88,12 @@ You can run the command ***create_smoothswing_from_hum_wav.cmd*** or ***create_s
 ## Send sounds to the saber
 Download the file ***[SoX_for_Polaris_EVO.zip](../blob/SmoothSwing/Utilities/SoX_for_Polaris_EVO.zip)*** from the repository and unzip it in the folder where the audio files are located.
 
-Run the command ***sendtosaber_erase_and_send_all.cmd*** in order to erase all the files on the saber and upload the new ones.
+Run the command ***sendtosaber_erase_and_send_all.cmd*** to erase all the files on the saber and upload the new ones.
 
 If you want only to send the Smooth Swing sounds, you can run ***sendtosaber_only_smoothswing.cmd***.
 
 ## Tune parameters in the FW
-The Smooth Swing uses few parameters that can be tuned in the FW, check the file CoreAudio.h
+The Smooth Swing uses a few parameters that can be tuned in the FW, check the file CoreAudio.h
 ```
 - MAX_VOLUME = 1;          // 1 is the max volume. Use a - lower number to be more quite e.g. at home
 

@@ -3,6 +3,8 @@
 - [I'm getting an error message after connection with Scintilla *'An OpenCore Polaris was detected, but Scintilla failed to communicate with it'*](#im-getting-an-error-message-after-connection-with-scintilla-an-opencore-polaris-was-detected-but-scintilla-failed-to-communicate-with-it)
 - [The bootloader is compromized and the Anima EVO is completely un-responsive](#the-bootloader-is-compromized-and-the-anima-evo-is-completely-un-responsive)
 - [I'm using VS Code with PlatformIO extension and I see lot of include errors](#im-using-vs-code-with-platformio-extension-and-i-see-lot-of-include-errors)
+- [Loading the firmware or sounds font from the command promt shows an error *'No writable Open-Core Saber'*]
+(#loading-the-firmware-or-sounds-font-from-the-command-promt-shows-an-error-no-writable-open-core-saber)
 
 ---
 
@@ -18,3 +20,8 @@
 
 ## I'm using VS Code with PlatformIO extension and I see lot of include errors
 >You can disable the *Squiggles Errors*. Go to setting and search *squiggles*. You should find *C_Cpp: Error Squiggles*. Disable it.
+
+---
+
+## Loading the firmware or sounds font from the command promt shows an error *'No writable Open-Core Saber'*
+>You can try to swtich off and on the saber or reconnect the USB cable.
